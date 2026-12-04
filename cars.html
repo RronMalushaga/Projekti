@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CarKosova Rent-a-Car | Katalogu i Makinave</title>
+    <link rel="stylesheet" href="stylecss/style.css">
+</head>
+<body>
+    <header>
+        <div class="logo">CarKosova</div>
+        <nav aria-label="Navigimi kryesor">
+            <a href="s1.html">Kryefaqja</a>
+            <a href="cars.html">Makinat</a>
+            <a href="about.html">Rreth nesh</a>
+            <a href="login.html">Login</a>
+            <a href="register.html">Regiester</a>
+
+        </nav>
+    </header>
+    <main>
+        <section class="catalog-header">
+            <h1>Makina me qira</h1>
+            <p>Filtro sipas kategorisë,preferencës apo çmimit.</p>
+
+
+            <form class="filter-bar">
+                <label for="categoryFilter">Kategoria:</label>
+                <select id="categoryFilter" name="category">
+                    <option value="all">Të gjitha</option>
+                    <option value="suv">SUV</option>
+                    <option value="hatchback">Hatchback</option>
+                    <option value="sedan">Sedan</option>
+                    <option value="elektrik">Elektrik</option>
+                </select>
+
+                <label for="transmissionFilter">Marshi:</label>
+                <select id="transmissionFilter" name="transmission">
+                    <option value="all">Të gjitha</option>
+                    <option value="automatic">Automatik</option>
+                    <option value="Manual">Manuale</option>
+
+                </select>
+                <button type="submit">Filtro</button>
+
+            </form>
+
+        </section>
+            <section class="fleet-grid">
+                    <h2>Makinat në dispozicion</h2>
+
+                 <article class="vehicle-card" data-category="hatchback" data-transmission="automatic">
+                    <img src="imagesF/car1.jpg.webp" alt="Volkswagen Golf 8">
+                    <div class="vehicle-info">
+                        <span class="badge">Hatchback</span>
+                        <h3>Volkswagen Golf 8</h3>
+                         <p class="specs">5 ulëse | Automaik | Benzinë | Me klimë</p> 
+                         <div class="vehicle-footer">
+                            <strong class="price">28 euro per ditë</strong>
+                            <a href="register.html" class="book">Rezervo tani</a>
+
+                         </div>  
+                    </div>
+
+
+
+
+                 </article>   
+
+                 <article class="vehicle card" data-category="suv" data-transmission="automatic">
+                    <img src="imagesF/car2.jpg" alt="Audi Q5">
+                    <div class="vehicle-info">
+                            <span class="badge">SUV</span>
+                            <h3>Audi Q5</h3>
+                            <p class="specs">5 ulëse | Automatik | 4x4 | Diesel</p>
+                            <div class="vehicle-footer">
+                                <strong class="price">55 euro për ditë</strong>
+                                <a href="register.html" class="book">Rezervo tani</a>
+                            </div>
+
+                    </div>
+
+
+
+
+                 </article>
+
+                 <article class="vehicle-card" data-category="electric" data-transmission="automatic">
+                    <img src="imagesF/car3.jpg" alt="Volkswagen ID.4">
+                    <div class="vehicle-info">
+                        <span class="badge">Elektrik</span>
+                        <h3>Volkswagen ID.4</h3>
+                            <p class="specs"> ulëse | 100% elektrik | 400km Range</p>
+                            <div class="vehicle-footer">
+                                <strong class="price">50 euro për ditë</strong>
+                                <a href="register.html" class="book">Rezervo tani</a>
+                            </div>
+                    </div>
+
+
+
+
+                 </article>
+
+                 <article class="vehicle-card" data-category="sedan" data-transmission="manual">
+                    <img src="imagesF/car1.jpg.webp" alt="Skoda oktavia">
+                    <div class="vehicle-info">
+                        <span class="badge">Sedan</span>
+                        <h3>Skoda Oktavia</h3>
+                        <p class="specs">5 Ulëse | Manual | Diesel | Bagazh i bollshem</p>
+                        <div class="vehicle-footer">
+                            <strong class="price">32 euro për ditë</strong>
+                            <a href="register.html" class="book">Rezervo tani</a>
+                        </div>
+
+                    </div>
+
+
+                 </article>
+
+            </section>
+                <aside class="fleet">
+                    <h2>Qfarë përfshihet me çdo qira?</h2>
+                    <p>Kilometrazh i pakufizuar, asistenc rrugore 24/7, mundësi dorëzimi ne çdo kohë</p>
+
+                </aside>
+    </main>
+<footer>
+    <p>2026 CarKosova Rent-a-Car. Të gjitha të drejtat të rezervuara</p>
+
+</footer>
+
+<script src="jsFolder/script.js"></script>
+</body>
+</html>
