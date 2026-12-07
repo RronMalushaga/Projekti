@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CarKosova Rent-a-Car | Login</title>
+    <link rel="stylesheet" href="stylecss/style.css">
+</head>
+<body>
+    <header>
+        <div class="logo">CarKosova</div>
+        <nav aria-label="Navigimi kryesor">
+            <a href="s1.html">Kryefaqja</a>
+            <a href="cars.html">Makinat</a>
+            <a href="aboutt.html">Rreth nesh</a>
+            <a href="login.html">Login</a>
+            <a href="register.html">Regjistrohu</a>
+        </nav>
+
+
+    </header>
+    <main>
+        <section class="auth-section">
+            <div class="auth-box">
+                <h1>Kyqu në llogari</h1>
+                <p>Hyr për të parë rezervimet e tua.</p>
+
+
+                <form id="loginForm" class="auth-form">
+                    <div class="form-group">
+                        <label for="loginEmail">Email adresa</label>
+                        <input type="email" id="loginEmail" name="email" placeholder="emri@shembull.com" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="loginPassword">Fjalëkalimi  </label>
+                        <div class="password-wrapper">
+                            <input type="password" id="loginPassword" name="password" placeholder="Shkruaj fjalëkalimin" required>
+                            <button type="button" class="toggle-password" data-target="loginPassword">Shfaq</button>
+                        </div>
+
+
+                    </div>
+                    <p id="loginMessage" class="form-message"></p>
+                    <button type="submit" class="submit">Kyqu</button>
+
+                </form>
+                <p class="auth-switch">Nuk ke ende llogari?<a href="register.html">Regjistrohu ketu</a></p>
+
+            </div>
+
+
+        </section>
+
+
+
+
+
+
+
+
+
+    </main>
+    <footer>
+        <p>2026 CarKosova Rent-a-Car.Të gjitha te drejtat e rezervuara.</p>
+
+    </footer>
+</body>
+</html>
