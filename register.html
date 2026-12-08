@@ -7,6 +7,80 @@
     <link rel="stylesheet" href="stylecss/style.css">
 </head>
 <body>
-    
+    <header>
+        <div class="logo">CarKosova</div>
+        <a href="s1.html">Kryefaqja</a>
+        <a href="cars.html">Makinat</a>
+        <a href="about.html">Rreth nesh</a>
+        <a href="login.html">Login</a>
+        <a href="register.html">Regjistrohu</a>
+    </header>
+
+        <main>
+            <section class="auth-section">
+                <div class="auth-box">
+                    <h1>Krijo llogari të re</h1>
+                    <p>Plotëso të dhënat bazë për të rezervuar makina në CarKosova.</p>
+
+                    <form id="registerForm" class="auth-form">
+                        <div class="form-group">    
+                            <label for="fullName">Emri dhe mbiemri</label>
+                            <input type="text" id="fullName" name="fullName" placeholder="Emri Mbiemri" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="registerEmail">Email adresa</label>
+                            <input type="email" id="registerEmail" name="email" placeholder="emri@shembull.com" required>
+                        </div>
+
+                            <div class="form-group">
+                                <label for="phone">Numri i telefonit</label>
+                                <input type="tel" id="phone" name="phone" placeholder="+383 44 000 000" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="registerPassword">Fjalëkalimi</label>
+                                <div class="password-wrapper">
+                                    <input type="password" id="registerPassword" name="password" placeholder="Minimum 6 karaktere" required>
+                                    <button type="button" class="toggle-password" data-target="registerPassword">Shfaq</button>
+
+                                </div>
+
+
+
+                            </div>
+                            <div class="form-group">
+                                <label for="confirmPassword">Konfirmo fjalëkalimin</label>
+                                <div class="password-wrapper">
+                                    <input type="password" id="confrimPassword" name="confirmPassword" placeholder="Përsërit fjalëkalimin" required>
+                                    <button type="button" class="toggle-password" data-target="confirmPassword">Shfaq</button>
+
+                                </div>
+
+
+                            </div>
+                            <p id="registerMessage" class="form-message"></p>
+                            <button type="submit" class="submit-btn">Regjistrohu</button>
+
+
+
+                    </form>
+                    <p class="auth-switch">Ke tashmë një llogari? <a href="login.html">Kyçu këtu</a></p>
+
+
+                </div>
+
+
+            </section>
+
+
+
+        </main>
+                <footer>
+                    <p>2026 CarKosova Rent-a-Car.Të gjitha të drejtat e rezervuara.</p>
+
+                </footer>
+                <script src="jsFolder/script.js"></script>
+
 </body>
 </html>
