@@ -422,9 +422,9 @@ margin-bottom: 6px;
 }
 .toggle-password{
     padding:0 12px;
-    background-color: #29303b;
-    color:#0f172a;
-    border:1px solid #343b46;
+    background-color: #2563eb;
+    color:#ffffff;
+    border:1px solid #2563eb;
     border-radius: 6px;
     cursor: pointer;
 
