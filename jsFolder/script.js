@@ -1,7 +1,7 @@
 const slides = document.querySelectorAll(".slider-box .slide");
 const prevBtn=document.getElementById("prevSlide");
 const nextBtn= document.getElementById("nextSlide");
-
+let indeksi=0;
     function shfaqSlajdin(nr){
         if(slides.length === 0){
             return;
@@ -9,7 +9,7 @@ const nextBtn= document.getElementById("nextSlide");
         }
         indeksi =(nr + slides.length) % slides.length;
         slides.forEach(function(slide,i) {
-            slides.class.List.toggle("active",i === indeksi);
+            slide.classList.toggle("active",i === indeksi);
 
         });
 
@@ -46,7 +46,7 @@ if(searchForm){
         e.preventDefault();
         const inputKerko = searchForm.querySelector("input");
         const teksti = inputKerko ? inputKerko.value.trim():"";
-        if(teskti === ""){
+        if(teksti === ""){
             return;
 
         }
@@ -71,11 +71,11 @@ function filtroMakinat(){
     ? transmissionFilter.value.toLowerCase()
     : "all";
 
-    for(const card of vehicleCads){
+    for(const card of vehicleCards){
         const cardKategoria =(card.dataset.category || "").toLowerCase();
         const cardMarshi = (card.dataset.transmission || "").toLowerCase();
 
-        const perputheKategoria =
+        const perputhetKategoria =
         kategoria === "all" ||
         cardKategoria === kategoria ||
         (kategoria === "elektrik" && cardKategoria === "electric");
@@ -120,11 +120,11 @@ for(const btn of toggleButtons){
         if(!fusha){
             return;
         }
-        if(fusha.type === "pasword"){
+        if(fusha.type === "password"){
             fusha.type="text";
             btn.textContent="Fsheh";
         }else{
-            fusha.type="pasword";
+            fusha.type="password";
             btn.textContent = "Shfaq";
         }
 
@@ -135,7 +135,7 @@ for(const btn of toggleButtons){
 
 
 const loginForm= document.getElementById("loginForm");
-const loginMessage=document.getElementById(".loginMessage");
+const loginMessage=document.getElementById("loginMessage");
 const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
 if(loginForm){
@@ -160,7 +160,7 @@ if(loginForm){
             return;
         }
         if(loginMessage){
-            loginMessage.textConent="U kyçët me sukses.";
+            loginMessage.textContent="U kyçët me sukses.";
         }
         loginForm.reset();
     });
