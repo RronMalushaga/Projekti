@@ -33,10 +33,14 @@
     }
 
     nav{
-        color:#f4f6f8;
+        color:#0f172a;
         text-decoration: none;
 
 
+    }
+    header nav a{
+        color:#0f172a;
+        text-decoration:none;
     }
     nav a:hover{
         color:#2563eb;
@@ -143,7 +147,7 @@ color:#f4f6f8;
 .submit-btn{
     padding:10px 16px;
     background-color: #2563eb;
-    color:#111317;
+    color:#ffffff;
     border: none;
     border-radius: 6px;
     font-weight:bold;
@@ -228,7 +232,13 @@ background-color: #ffffff;
     border-radius: 6px;
     border:1px solid #cbd5e1;
     background-color: #ffffff;
-    color:#f4f6f8;
+    color:#0f172a;
+
+}
+select option{
+    background-color: #ffffff;
+    color:#0f172a;
+
 
 }
 .fleet-grid{
@@ -397,7 +407,7 @@ margin-bottom: 6px;
     border-radius: 6px;
     border:1px solid #cbd5e1;
     background-color: #ffffff;
-    color:#f4f6f8;
+    color:#0f172a;
 }   
 
 
@@ -413,7 +423,7 @@ margin-bottom: 6px;
 .toggle-password{
     padding:0 12px;
     background-color: #29303b;
-    color:#f4f6f8;
+    color:#0f172a;
     border:1px solid #343b46;
     border-radius: 6px;
     cursor: pointer;
