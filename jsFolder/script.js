@@ -180,10 +180,10 @@ const telefoniRegex=/^(\+383|0)4[3-9]\d{6}$/;
             const emailInput=document.getElementById("registerEmail");
             const phoneInput=document.getElementById("phone");
             const passwordInput=document.getElementById("registerPassword");
-            const confirmInput=document.getElementById("confirmPassowrd");
+            const confirmInput=document.getElementById("confirmPassword");
 
             const fullName=fullNameInput ? fullNameInput.value.trim():"";
-            const email = emailInput ? email.Input.value.trim():"";
+            const email = emailInput ? emailInput.value.trim():"";
             const phone= phoneInput ? phoneInput.value.trim():"";
             const password= passwordInput ? passwordInput.value:"";
             const confirmPassword=confirmInput ? confirmInput.value:"";
