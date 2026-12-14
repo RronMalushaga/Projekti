@@ -6,7 +6,7 @@
 }
 
     body{
-        background-color: #ffffff;
+        background-color: #0800ec0d;
         color: #0f172a;
         font-family: Arial, sans-serif;
         line-height:1.5;
@@ -18,8 +18,8 @@
         justify-content: space-between;
         align-items: center;
         padding: 16px 32px;
-        background-color: #ffffff;
-        border-bottom: 1px solid #e2e8f0;
+        background-color: #ffffff00;
+        border-bottom: 2px solid #2563eb;
 
 
     }
@@ -35,15 +35,21 @@
     nav{
         color:#0f172a;
         text-decoration: none;
+        display:flex;
+        align-items: center;
+        gap:20px;
 
 
     }
     header nav a{
         color:#0f172a;
         text-decoration:none;
+        font-weight:500;
+        padding-bottom:2px;
     }
     nav a:hover{
         color:#2563eb;
+        border-bottom:2px solid #2563eb;
 
     }
 
@@ -77,7 +83,9 @@ h2{
         position:relative;
         max-width:720px;
         margin:20px auto;
-        background-color: #f8fafc;
+        background-color: #eff6ff;
+        border-color:#93c5fd;
+        box-shadow:0 4px 14px rgba(37,99,235,0,08);
         padding:16px;
         border-radius: 10px;
         border:1px solid #cbd5e1;
@@ -137,7 +145,7 @@ margin-top:16px;
     border-radius:6px;
     border:1px solid #cbd5e1;
     background-color:#ffffff;
-color:#f4f6f8;
+color:#0f172a;
 
 }
 
@@ -151,7 +159,7 @@ color:#f4f6f8;
     border: none;
     border-radius: 6px;
     font-weight:bold;
-    text-decoration: none;;
+    text-decoration: none;
 cursor:pointer;
 
 }
@@ -163,6 +171,8 @@ cursor:pointer;
 .car-types-block{
     margin-top:16px;
     margin-bottom:28px;
+    padding-bottom:24px;
+    border-bottom:2px solid #2563eb;
 
 }
 
@@ -185,9 +195,9 @@ cursor:pointer;
 }
 
 .manufacturers-list{
-    display:flex;
-    flex-wrap:wrap;
-    gap:12px;
+    display:grid;
+    grid-template-columns:repeat(4, 1fr);
+    gap:14px;
     list-style:none;
     margin-top:12px;
 
@@ -195,10 +205,17 @@ cursor:pointer;
 }
 
 .manufacturers-list li {
-background-color: #ffffff;
-    padding: 10px 16px;
-    border-radius: 6px;
-    border: 1px solid #e2e8f0;
+    display:flex;
+    align-items: center;
+    justify-content: center;
+    text-align:center;
+    aspect-ratio: 1/1;
+    background-color: #ffffff;
+    padding: 10px;
+    border: 1.5px solid #64748b;
+    border-radius: 8px;
+    color:#0f172a;
+    font-weight:bold;
 }
 
 .rental-info,
@@ -324,7 +341,7 @@ color:#22c55e;
 }
 .story-column p{
     margin-bottom:14px;
-    color:#d2d7df;
+    color:#334155;
 }
 .quick-facts{
 flex:1 1 260px;
@@ -346,7 +363,7 @@ border:1px solid #cbd5e1;
 }
 .fact-item span{
 
-    color:#b4bcc8;
+    color:#475569;
     font-size:14px;
 
 }
@@ -388,7 +405,7 @@ max-width: 440px;
     border:1px solid #29303b;
 }
 .auth-box p{
-    color:#b4bcc8;
+    color:#475569;
     margin-bottom:18px;
 }
 .form-group{
