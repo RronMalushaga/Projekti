@@ -148,7 +148,9 @@ color:#0f172a;
 
 }
 
-.search-bar button,
+.search-bar button{
+    width:auto;
+}
 .filter-bar button,
 .book-btn,
 .submit-btn{
