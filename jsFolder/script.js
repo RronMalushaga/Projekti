@@ -169,7 +169,7 @@ if(loginForm){
 
 const registerForm = document.getElementById("registerForm");
 const registerMessage=document.getElementById("registerMessage");
-const emriRegex= /^[A-Za-zËëç]{3,}$/;
+const emriRegex= /^[A-Za-zËëç\s]{3,}$/;
 const telefoniRegex=/^(\+383|0)4[3-9]\d{6}$/;
 
     if(registerForm){
